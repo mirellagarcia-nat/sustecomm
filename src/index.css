@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-natura-light: #fef3c7;
+  --color-natura-orange: #f97316;
+  --color-natura-brown: #78350f;
+  
+  --color-avon-light: #fdf2f8;
+  --color-avon-pink: #ec4899;
+  --color-avon-magenta: #be185d;
+  --color-avon-dark: #831843;
+}
+
+body {
+  background-color: #f4f4f5; /* zinc-100 */
+  color: #18181b; /* zinc-900 */
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+@layer utilities {
+  .bg-gradient-brands {
+    background: linear-gradient(135deg, var(--color-natura-orange) 0%, var(--color-avon-magenta) 100%);
+  }
+}
